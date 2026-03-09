@@ -1,1 +1,11 @@
 @import "tailwindcss";
+
+@theme {
+  --color-brand-black: #1A0A2E;
+  --color-brand-dark: #2D1450;
+  --color-brand-gold: #E84393;
+  --color-brand-white: #FFF0F5;
+
+  --font-playfair: var(--font-playfair);
+  --font-inter: var(--font-inter);
+}
