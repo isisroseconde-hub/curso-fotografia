@@ -9,10 +9,10 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          black: '#0A0A0A',
-          dark: '#1A1A1A',
-          gold: '#C9A84C',
-          white: '#FAFAFA',
+          black: '#1A0A2E',
+          dark: '#2D1450',
+          gold: '#E84393',
+          white: '#FFF0F5',
         },
       },
       fontFamily: {
