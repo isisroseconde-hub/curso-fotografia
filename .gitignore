@@ -1,0 +1,40 @@
+
+
+# Environment & Secrets (AIOX)
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Dependencies (AIOX)
+node_modules/
+node_modules
+
+# Build & Logs (AIOX)
+.next/
+dist/
+build/
+*.log
+logs/
+tsconfig.tsbuildinfo
+
+# IDE & OS (AIOX)
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+
+# AIOX Framework (project mode - not source)
+.aiox-core/
+.aiox/
+.antigravity/
+.codex/
+.cursor/
+.gemini/
+.github/agents/
+
+# AIOX Local (AIOX)
+.claude/
+*.key
+*.pem
